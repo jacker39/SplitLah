@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: #0d0d1a;
+  font-family: "DM Sans", sans-serif;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+input {
+  caret-color: #4ecdc4;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+button {
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+button:active {
+  opacity: 0.75;
+  transform: scale(0.97);
+}
